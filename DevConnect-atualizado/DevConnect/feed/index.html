@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>Início | DevConnect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-page="feed">
+  <p id="auth-gate" role="status">Verificando sua sessão…</p>
+  <div id="app-shell" hidden></div>
+  <main id="page-content" class="page-content">
+    <header class="page-heading">
+      <p class="eyebrow">COMUNIDADE DEV</p>
+      <h1>Seu feed</h1>
+      <p class="page-description">Acompanhe as ideias e novidades da comunidade.</p>
+    </header>
+    <section class="panel composer" aria-labelledby="composer-title">
+      <div class="section-heading">
+        <h2 id="composer-title">Compartilhe o que está construindo</h2>
+        <span class="coming-soon">EM BREVE</span>
+      </div>
+      <textarea rows="3" placeholder="Escreva uma publicação…" aria-label="Escreva uma publicação" disabled></textarea>
+      <div class="composer-footer">
+        <p>Publicações serão habilitadas quando a API estiver disponível.</p>
+        <button class="primary-button" type="button" disabled>Publicar</button>
+      </div>
+    </section>
+    <section class="panel empty-state" aria-label="Feed de publicações">
+      <span class="empty-icon" aria-hidden="true">✳</span>
+      <h2>Seu feed começa aqui</h2>
+      <p>O backend ainda não oferece publicações. Quando esse recurso estiver disponível, as novidades aparecerão nesta página.</p>
+    </section>
+  </main>
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/app-shell.js"></script>
+</body>
+</html>

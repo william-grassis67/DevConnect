@@ -1,0 +1,47 @@
+# Maven and Java build output
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+!**/maven-wrapper.jar
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+credentials.json
+secrets/
+application-local.properties
+application-secrets.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+hs_err_pid*
+uploads/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+.DS_Store
+Thumbs.db

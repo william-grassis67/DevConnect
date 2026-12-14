@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>Explorar | DevConnect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-page="explore">
+  <p id="auth-gate" role="status">Verificando sua sessão…</p>
+  <div id="app-shell" hidden></div>
+  <main id="page-content" class="page-content">
+    <header class="page-heading">
+      <p class="eyebrow">DESCOBERTA</p>
+      <h1>Explorar</h1>
+      <p class="page-description">Encontre programadores, publicações e assuntos da comunidade.</p>
+    </header>
+    <label class="sr-only" for="user-search">Buscar programadores por username ou nome</label>
+    <input id="user-search" class="topic-search" type="search" placeholder="Buscar por nome ou @username" autocomplete="off">
+    <p id="search-status" class="operation-status" role="status">Digite para encontrar pessoas na comunidade.</p>
+    <section id="search-results" class="user-results" aria-live="polite"></section>
+    <button id="load-more-results" class="secondary-button load-more" type="button" hidden>Carregar mais</button>
+    <section id="search-empty" class="panel empty-state">
+      <span class="empty-icon" aria-hidden="true">⌕</span>
+      <h2>Encontre sua comunidade</h2>
+      <p>Pesquise por username ou nome de exibição. Os resultados vêm do DevConnect.</p>
+    </section>
+  </main>
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/app-shell.js"></script>
+  <script src="../js/user-pages.js"></script>
+</body>
+</html>

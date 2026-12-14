@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar | DevConnect</title>
+  <meta name="theme-color" content="#080808">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- Área principal: formulário -->
+  <main class="access">
+    <p class="logo">Dev<span>Connect</span></p>
+
+    <div class="access__body">
+      <h1>Bem-vindo<br>de volta.</h1>
+      <p class="lead">Entre para acompanhar projetos, tirar dúvidas e programar junto com a comunidade.</p>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required aria-describedby="email-error">
+          <p class="error" id="email-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="password">Senha</label>
+          <div class="field__control">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Sua senha" required aria-describedby="password-error">
+            <button type="button" id="toggle" aria-controls="password" aria-pressed="false">Mostrar</button>
+          </div>
+          <p class="error" id="password-error" aria-live="polite"></p>
+        </div>
+
+        <div class="options">
+          <label class="check"><input type="checkbox" id="remember"> Lembrar de mim</label>
+          <a href="#" data-soon="A recuperação de senha">Esqueceu sua senha?</a>
+        </div>
+
+        <button type="submit" class="submit">ENTRAR</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+
+      <p class="signup">Ainda não tem conta? <a href="../register/index.html">Criar conta</a></p>
+    </div>
+  </main>
+
+  <!-- Área secundária: histórico de branches que se conectam -->
+  <aside class="graph" aria-label="DevConnect: ideias que se encontram">
+    <p class="graph__title">Seu código encontra o de outras pessoas.</p>
+    <svg viewBox="0 0 480 440" aria-hidden="true">
+      <g class="lines">
+        <path pathLength="1" d="M240 440V20"/>
+        <path pathLength="1" d="M240 400L90 310V190L240 100"/>
+        <path pathLength="1" d="M240 340L390 260V140L240 60"/>
+        <path pathLength="1" d="M90 250L30 214V20"/>
+        <path pathLength="1" d="M390 200L450 164V20"/>
+      </g>
+      <g class="nodes">
+        <circle cx="240" cy="400" r="9"/><circle cx="240" cy="340" r="9"/>
+        <circle cx="90" cy="250" r="9"/><circle cx="390" cy="200" r="9"/>
+        <circle cx="30" cy="100" r="9"/><circle cx="450" cy="90" r="9"/>
+        <circle class="merge" cx="240" cy="100" r="15"/><circle class="merge" cx="240" cy="60" r="15"/>
+      </g>
+      <g class="tags">
+        <text x="108" y="255">sua-ideia</text>
+        <text x="372" y="205" text-anchor="end">revisão</text>
+        <text x="262" y="405">main</text>
+      </g>
+    </svg>
+    <code class="graph__code">git merge comunidade</code>
+  </aside>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>Perfil | DevConnect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-page="profile">
+  <p id="auth-gate" role="status">Verificando sua sessão…</p>
+  <div id="app-shell" hidden></div>
+  <main id="page-content" class="page-content">
+    <header class="page-heading">
+      <p class="eyebrow">PERFIL PÚBLICO</p>
+      <h1>Perfil</h1>
+      <p class="page-description">Conheça a trajetória de quem faz parte do DevConnect.</p>
+    </header>
+
+    <section class="panel profile-card" aria-label="Informações do perfil">
+      <div class="profile-avatar-wrap">
+        <span id="profile-avatar-fallback" class="profile-photo" aria-hidden="true"></span>
+        <img id="profile-avatar" class="profile-photo profile-avatar-image" alt="Foto de perfil" hidden>
+      </div>
+      <div class="profile-identity">
+        <div class="profile-title-row">
+          <div>
+            <h2 id="profile-name">Carregando perfil…</h2>
+            <p id="profile-nickname"></p>
+          </div>
+          <div class="profile-actions">
+            <button id="follow-profile" class="primary-button" type="button" hidden>Seguir</button>
+            <button id="edit-profile" class="secondary-button" type="button" hidden>Editar perfil</button>
+            <button id="share-profile" class="secondary-button" type="button">Compartilhar</button>
+          </div>
+        </div>
+        <div class="profile-stats" aria-label="Estatísticas do perfil">
+          <span><strong id="profile-post-count">0</strong> publicações</span>
+          <button type="button" data-list="followers"><strong id="profile-follower-count">0</strong> seguidores</button>
+          <button type="button" data-list="following"><strong id="profile-following-count">0</strong> seguindo</button>
+        </div>
+        <p id="profile-bio" class="profile-bio"></p>
+      </div>
+    </section>
+    <p id="profile-status" class="operation-status" role="status"></p>
+
+    <section class="profile-sections" aria-labelledby="publications-title">
+      <div class="section-heading profile-section-heading">
+        <h2 id="publications-title">Publicações</h2>
+        <span id="publications-label" class="section-count">0 publicações</span>
+      </div>
+      <div id="profile-publications" class="publication-grid">
+        <div class="panel empty-state publication-empty">
+          <span class="empty-icon" aria-hidden="true">▦</span>
+          <h3>Ainda não há publicações</h3>
+          <p>As publicações aparecerão aqui quando o backend oferecer esse recurso.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="edit-profile-dialog" class="app-dialog">
+    <form id="edit-profile-form" class="dialog-content">
+      <header class="dialog-heading">
+        <div>
+          <p class="eyebrow">SUA CONTA</p>
+          <h2>Editar perfil</h2>
+        </div>
+        <button class="icon-button" type="button" data-close-dialog="edit-profile-dialog" aria-label="Fechar">×</button>
+      </header>
+      <div class="edit-avatar-row">
+        <span id="edit-avatar-fallback" class="edit-avatar-fallback" aria-hidden="true"></span>
+        <img id="edit-avatar-preview" class="edit-avatar-preview" alt="Prévia da foto de perfil" hidden>
+        <div>
+          <label class="upload-button" for="avatar-file">Alterar foto</label>
+          <input id="avatar-file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+          <button id="remove-avatar" class="text-button" type="button" hidden>Remover foto</button>
+          <small>JPEG, PNG ou WebP · até 5 MB</small>
+        </div>
+      </div>
+      <label class="form-field" for="edit-name">Nome de exibição
+        <input id="edit-name" name="nome" type="text" maxlength="100" required autocomplete="name">
+      </label>
+      <label class="form-field" for="edit-nickname">Username
+        <span class="username-input"><span>@</span><input id="edit-nickname" name="nickname" type="text" minlength="3" maxlength="30" pattern="[A-Za-z0-9._\-]+" required autocomplete="username"></span>
+      </label>
+      <label class="form-field" for="edit-bio">Biografia
+        <textarea id="edit-bio" name="bio" rows="3" maxlength="500" placeholder="Conte um pouco sobre você"></textarea>
+      </label>
+      <p id="edit-profile-status" class="operation-status" role="status"></p>
+      <button id="save-profile" class="primary-button dialog-submit" type="submit">Salvar alterações</button>
+    </form>
+  </dialog>
+
+  <dialog id="connections-dialog" class="app-dialog connections-dialog">
+    <section class="dialog-content">
+      <header class="dialog-heading">
+        <div>
+          <p class="eyebrow">COMUNIDADE</p>
+          <h2 id="connections-title">Seguidores</h2>
+        </div>
+        <button class="icon-button" type="button" data-close-dialog="connections-dialog" aria-label="Fechar">×</button>
+      </header>
+      <p id="connections-status" class="operation-status" role="status"></p>
+      <div id="connections-list" class="connections-list"></div>
+      <button id="load-more-connections" class="secondary-button load-more" type="button" hidden>Carregar mais</button>
+    </section>
+  </dialog>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/app-shell.js"></script>
+  <script src="../js/user-pages.js"></script>
+</body>
+</html>
