@@ -4,12 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Entrar | DevConnect</title>
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#000000">
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <!-- Área principal: formulário -->
   <main class="access">
     <p class="logo">Dev<span>Connect</span></p>
 
@@ -45,32 +44,6 @@
       <p class="signup">Ainda não tem conta? <a href="../register/index.html">Criar conta</a></p>
     </div>
   </main>
-
-  <!-- Área secundária: histórico de branches que se conectam -->
-  <aside class="graph" aria-label="DevConnect: ideias que se encontram">
-    <p class="graph__title">Seu código encontra o de outras pessoas.</p>
-    <svg viewBox="0 0 480 440" aria-hidden="true">
-      <g class="lines">
-        <path pathLength="1" d="M240 440V20"/>
-        <path pathLength="1" d="M240 400L90 310V190L240 100"/>
-        <path pathLength="1" d="M240 340L390 260V140L240 60"/>
-        <path pathLength="1" d="M90 250L30 214V20"/>
-        <path pathLength="1" d="M390 200L450 164V20"/>
-      </g>
-      <g class="nodes">
-        <circle cx="240" cy="400" r="9"/><circle cx="240" cy="340" r="9"/>
-        <circle cx="90" cy="250" r="9"/><circle cx="390" cy="200" r="9"/>
-        <circle cx="30" cy="100" r="9"/><circle cx="450" cy="90" r="9"/>
-        <circle class="merge" cx="240" cy="100" r="15"/><circle class="merge" cx="240" cy="60" r="15"/>
-      </g>
-      <g class="tags">
-        <text x="108" y="255">sua-ideia</text>
-        <text x="372" y="205" text-anchor="end">revisão</text>
-        <text x="262" y="405">main</text>
-      </g>
-    </svg>
-    <code class="graph__code">git merge comunidade</code>
-  </aside>
 
   <script src="../js/config.js"></script>
   <script src="../js/api.js"></script>
